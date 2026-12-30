@@ -47,4 +47,37 @@ test.describe('User Registration Test Suite', () => {
 
         });
 
+    test('TC_REG_003 - Verify registration with uppercase characters in First Name and Last Name',
+        async ({ page }) => {
+
+            const registerPage = new RegisterPage(page);
+
+            const firstName = 'JOHN';
+            const lastName = 'SMITH';
+            const email = 'john456@gmail.com';
+            const password = 'Test@12345';
+
+            await registerPage.navigateToApplication();
+
+            await registerPage.clickSignUp();
+
+            await expect(page).toHaveURL(/register/);
+
+            await registerPage.enterRegistrationDetails(
+                firstName,
+                lastName,
+                email,
+                password
+            );
+
+            await registerPage.clickCreateAccount();
+
+            await expect(page).toHaveURL(/account/);
+
+            console.log(
+                'TC_REG_003: Uppercase name registration completed successfully'
+            );
+
+        });
+
 });
