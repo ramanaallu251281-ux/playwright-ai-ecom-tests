@@ -47,7 +47,7 @@ test.describe('User Registration Test Suite', () => {
 
         });
 
-    test('TC_REG_003 - Verify registration with uppercase characters in First Name and Last Name',
+    test('TC_REG_002 - Verify registration with uppercase characters in First Name and Last Name',
         async ({ page }) => {
 
             const registerPage = new RegisterPage(page);
@@ -75,7 +75,7 @@ test.describe('User Registration Test Suite', () => {
             await expect(page).toHaveURL(/account/);
 
             console.log(
-                'TC_REG_003: Uppercase name registration completed successfully'
+                'TC_REG_002: Uppercase name registration completed successfully'
             );
 
         });
