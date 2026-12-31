@@ -38,6 +38,21 @@ npm run codegen
 
 HTML reports are written to `playwright-report/`, and failure traces and screenshots are retained in `test-results/`.
 
+## Allure reports
+
+Allure results are generated in `allure-results/` during test runs.
+
+```bash
+npm run allure:generate
+npm run allure:open
+```
+
+To generate and open the report directly:
+
+```bash
+npm run allure:serve
+```
+
 ## Structure
 
 - `pages/` contains Page Object Model classes.

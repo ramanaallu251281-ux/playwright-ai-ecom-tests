@@ -15,6 +15,7 @@ Use these conventions when working on this Playwright Test application.
 - `test-data/` contains Excel test data and the ExcelJS reader.
 - `playwright.config.ts` configures browsers, reporting, retries, screenshots, traces, and the test server.
 - `public/` contains the local fixture application.
+- Allure results are written to `allure-results/`; generated reports are written to `allure-report/`.
 
 ## Test implementation
 
@@ -79,6 +80,19 @@ Run a single test file:
 
 ```bash
 npx playwright test tests/registertest.spec.ts
+```
+
+Generate and open the Allure report:
+
+```bash
+npm run allure:generate
+npm run allure:open
+```
+
+Generate and open Allure results directly:
+
+```bash
+npm run allure:serve
 ```
 
 ## Validation
